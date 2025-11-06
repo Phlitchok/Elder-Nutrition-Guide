@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px; /* ขยายความกว้างกว่าหน้ารายการ */
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ปุ่มย้อนกลับ */
+.back-link {
+    margin-bottom: 15px;
+}
+
+.back-link a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    color: #2c5a4a;
+    font-size: 2.2em; /* เน้นหัวข้อใหญ่ๆ */
+}
+
+/* รูปภาพหลัก */
+.recipe-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.recipe-content {
+    font-size: 1.2em; /* เพิ่มขนาดฟอนต์พื้นฐานให้อ่านง่าย */
+    line-height: 1.7; /* เพิ่มระยะห่างบรรทัด */
+    color: #333;
+}
+
+.recipe-section {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee; /* เส้นคั่นบางๆ */
+    padding-bottom: 15px;
+}
+
+.recipe-section h2 {
+    font-size: 1.6em;
+    color: #333;
+    border-left: 5px solid #007bff; /* แถบสีข้างๆ หัวข้อ */
+    padding-left: 10px;
+}
+
+/* ปรับการแสดงผลรายการ (list) */
+.recipe-section ul, 
+.recipe-section ol {
+    padding-left: 30px; /* เพิ่มระยะห่างด้านซ้าย */
+}
+
+.recipe-section li {
+    margin-bottom: 10px; /* ระยะห่างระหว่างข้อ */
+}
+
+
+/*
+ * public/recipe-detail.css
+ * (เพิ่มโค้ดนี้ล่างสุด)
+*/
+
+/* --- VVVVVV โค้ดใหม่สำหรับปุ่มจ่ายตลาด VVVVVV --- */
+
+/* สไตล์ของปุ่ม "เพิ่มวัตถุดิบ" */
+#add-to-list-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 10px;    /* เพิ่มระยะห่างจากหัวข้อ */
+    margin-bottom: 20px; /* เพิ่มระยะห่างจากรายการ */
+    
+    /* === สีส้ม ดึงดูดสายตา === */
+    background-color: #E57C23; 
+    color: white;
+    
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+    
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+/* ตอนเอาเมาส์ชี้ */
+#add-to-list-btn:hover {
+    background-color: #D46E1E; /* สีส้มเข้มขึ้น */
+}
+
+/* ตอนที่ปุ่มถูกกดไปแล้ว (disabled) */
+#add-to-list-btn:disabled {
+    /* (JavaScript ของเราจะเปลี่ยนสีเป็นสีเขียว 
+       แต่เราเพิ่มความจางและเปลี่ยน cursor ที่นี่) */
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+/* --- ^^^^^^ จบโค้ดใหม่ ^^^^^^ --- */

@@ -1,0 +1,46 @@
+/*
+ * knowledge.css
+ * (สไตล์สำหรับหน้าคลังความรู้)
+*/
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 1.8em;
+}
+
+.page-description {
+    text-align: center;
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* สไตล์ของการ์ดบทความ */
+.article-card {
+    background-color: #fcfcfc;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+}
+
+.article-card h2 {
+    color: #005a34; /* สีเขียวเดียวกับ Navbar */
+    margin-bottom: 10px;
+}
+
+.article-card p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.article-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}

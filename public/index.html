@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คำนวน BMI ผู้สูงอายุ</title>
+    <link rel="stylesheet" href="style.css">
+
+    ...
+    <title>...</title>
+    
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="style.css"> </head>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="brand-name">
+           Elder Nutrition Guide
+           <br>
+            💚 โภชนาการผู้สูงวัย
+        </a>
+        <div class="nav-links">
+    <a href="index.html">คำนวณ BMI</a>
+    <a href="recipes.html">สูตรอาหาร</a>
+    <a href="knowledge.html">คลังความรู้</a>
+    <a href="guide.html">คู่มือเลือกทาน</a>
+    <a href="tracker.html">ติดตามน้ำ</a>
+    <a href="shopping-list.html">🛒 จ่ายตลาด</a>
+    </div>
+    </nav>
+
+    <div class="container">
+        <h1>คำนวน BMI เพื่อโภชนาการผู้สูงอายุ</h1>
+        <div class="form-group">
+            <label for="weight">น้ำหนัก(กิโลกรัม)</label>
+            <input type="number" id="weight" placeholder="เช่น 60">
+        </div>
+        <div class="form-group">
+            <label for="height">ส่วนสูง(เซนติเมตร)</label>
+            <input type="number" id="height" placeholder="เช่น 165">
+        </div>
+        <button id="calculateBtn">คำนวน BMI</button>
+        <div id="result">
+            <h2>ผลลัพธ์</h2>
+            <p id="bmiValue">---</p>
+            <p id="bmiCategory">---</p>
+        </div>
+       <div id="recommend-link"></div>
+            
+
+        <a href="recipes.html" class="nav-link-secondary">
+            หรือไปดูสูตรอาหารทั้งหมด
+        </a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

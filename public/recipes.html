@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สูตรอาหารสำหรับผู้สูงอายุ</title>
+    <link rel="stylesheet" href="recipes.css">
+
+...
+    <title>...</title>
+    
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="style.css"> </head>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="brand-name">
+           Elder Nutrition Guide
+                <br>
+            💚 โภชนาการผู้สูงวัย
+        </a>
+      <div class="nav-links">
+    <a href="index.html">คำนวณ BMI</a>
+    <a href="recipes.html">สูตรอาหาร</a>
+    <a href="knowledge.html">คลังความรู้</a>
+    <a href="guide.html">คู่มือเลือกทาน</a>
+    <a href="tracker.html">ติดตามน้ำ</a>
+    <a href="shopping-list.html">🛒 จ่ายตลาด</a>
+    </div>
+    </nav>
+
+    <div class="container">
+        
+        <h1>เมนูแนะนำสำหรับผู้สูงอายุ</h1>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+            <button class="filter-btn" data-filter="soft">เคี้ยวง่าย</button>
+            <button class="filter-btn" data-filter="low-sodium">โซเดียมต่ำ</button>
+            <button class="filter-btn" data-filter="high-protein">โปรตีนสูง</button>
+        </div>
+
+        <div class="recipe-list" id="recipe-list">
+            <p>กำลังโหลดสูตรอาหาร...</p>
+        </div>
+
+    </div> <script src="recipes-dynamic.js"></script>
+</body>
+</html>

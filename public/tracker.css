@@ -1,0 +1,88 @@
+/*
+ * tracker.css
+ * (สไตล์สำหรับหน้าติดตามน้ำ)
+*/
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+.page-description {
+    text-align: center;
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* --- แถบสรุปผล --- */
+.tracker-summary {
+    text-align: center;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f0f7ff;
+    border: 1px solid #cce0ff;
+    border-radius: 8px;
+}
+.tracker-summary span {
+    color: #0056b3;
+    font-weight: bold;
+}
+
+/* --- ที่วางแก้วน้ำ (Grid Layout) --- */
+.glass-container {
+    display: grid;
+    /* สร้าง 4 คอลัมน์ (auto-fit)
+      แต่ละคอลัมน์กว้างอย่างน้อย 100px 
+    */
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 20px; /* ระยะห่างระหว่างแก้ว */
+    margin-bottom: 30px;
+    padding: 20px 0;
+}
+
+/* --- สไตล์ของ "แก้วน้ำ" --- */
+.glass {
+    height: 150px;
+    border: 3px solid #cce0ff; /* ขอบแก้วสีฟ้าอ่อน */
+    background-color: #f9f9f9;
+    border-top: none; /* แก้วไม่มีขอบบน */
+    border-radius: 0 0 15px 15px; /* ก้นแก้วโค้ง */
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+    
+    /* ใช้สำหรับแสดงตัวเลข */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #cce0ff;
+}
+.glass:hover {
+    background-color: #f0f7ff;
+}
+
+/* --- สไตล์ของ "แก้วที่เติมน้ำแล้ว" --- */
+.glass.filled {
+    /* เปลี่ยนจากขอบ เป็น "น้ำ" สีฟ้า */
+    background-color: #8ec5fc; 
+    border-color: #0056b3;
+    color: #004a99;
+}
+
+/* --- ปุ่มรีเซ็ต --- */
+#reset-button {
+    display: block;
+    margin: 0 auto;
+    font-size: 1em;
+    padding: 10px 20px;
+    background-color: #dc3545; /* สีแดง */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#reset-button:hover {
+    background-color: #c82333;
+}

@@ -1,0 +1,61 @@
+/*
+ * shopping-list.css
+ * (สไตล์สำหรับหน้าจ่ายตลาด)
+*/
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+.page-description {
+    text-align: center;
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* --- สไตล์ของ Checklist --- */
+#list-container ul {
+    list-style: none; /* เอาจุดดำๆ ออก */
+    padding: 0;
+    margin: 0;
+}
+
+#list-container li {
+    font-size: 1.2em;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+/* ให้ checkbox ใหญ่ขึ้น ติ๊กง่าย */
+#list-container input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* สไตล์เมื่อติ๊กแล้ว (ขีดฆ่า) */
+#list-container li.checked {
+    color: #888;
+    text-decoration: line-through;
+    background-color: #f9f9f9;
+}
+
+/* --- ปุ่มล้างรายการ --- */
+#clear-list-btn {
+    display: block;
+    margin: 30px auto 0 auto;
+    font-size: 1em;
+    padding: 10px 20px;
+    background-color: #dc3545; /* สีแดง */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#clear-list-btn:hover {
+    background-color: #c82333;
+}

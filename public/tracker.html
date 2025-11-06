@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดตามการดื่มน้ำ - Elder Nutrition Guide</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="brand-name">
+            💚 โภชนาการผู้สูงวัย
+        </a>
+        <div class="nav-links">
+    <a href="index.html">คำนวณ BMI</a>
+    <a href="recipes.html">สูตรอาหาร</a>
+    <a href="knowledge.html">คลังความรู้</a>
+    <a href="guide.html">คู่มือเลือกทาน</a>
+    <a href="tracker.html">ติดตามน้ำ</a>
+    <a href="shopping-list.html">🛒 จ่ายตลาด</a>
+    </div>
+    </nav>
+
+    <div class="container">
+        <h1>ติดตามการดื่มน้ำ</h1>
+        <p class="page-description">
+            พยายามดื่มให้ได้อย่างน้อย 8 แก้วต่อวัน
+            <br>
+            คลิกที่แก้วน้ำเพื่อบันทึก (เว็บจะจดจำไว้ให้คุณ)
+        </p>
+
+        <div class="tracker-summary">
+            <h3>วันนี้คุณดื่มไปแล้ว: <span id="counter">0</span> / 8 แก้ว</h3>
+        </div>
+
+        <div class="glass-container">
+            </div>
+
+        <button id="reset-button">เริ่มนับใหม่ (รีเซ็ต)</button>
+
+    </div> <script src="tracker.js"></script>
+</body>
+</html>
